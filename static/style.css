@@ -214,3 +214,81 @@ footer {
     margin-top: 15px;
     font-weight: bold;
 }
+
+
+/* ===== CELULARES ===== */
+@media (max-width: 768px) {
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    /* HERO */
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8em;
+    }
+
+    .hero p {
+        font-size: 0.95em;
+    }
+
+    /* GRID */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CARD */
+    .card {
+        padding: 20px;
+    }
+
+    .card img {
+        height: 140px;
+    }
+
+    /* FORM */
+    .contact-form {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    /* MODAL */
+    .modal img {
+        max-width: 95%;
+        max-height: 70%;
+    }
+}
+
+
+/* ===== CELULARES PEQUEÑOS ===== */
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 1.5em;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .section h2 {
+        font-size: 1.5em;
+    }
+
+    nav h2 {
+        font-size: 1.2em;
+    }
+}
