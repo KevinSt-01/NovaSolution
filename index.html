@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaSolutions</title>
+<link rel="stylesheet" href="static/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h2>NovaSolutions</h2>
+    <div>
+        <a href="#">Inicio</a>
+        <a href="#section-Service" data-aos="fade-up">Servicios</a>
+        <a href="#contactForm">Contacto</a>
+    </div>
+</nav>
+
+
+<section class="hero">
+    <div data-aos="zoom-in">
+        <h1>Transformamos tu negocio con tecnología</h1>
+        <p>Software personalizado y soluciones digitales</p>
+        <a href="#contactForm">
+            <button class="btn">Empezar ahora</button>
+        </a>
+        
+    </div>
+</section>
+
+
+<section class="section" data-aos="fade-down">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+        Somos una empresa de desarrollo de software enfocada en crear soluciones digitales accesibles y personalizadas
+        para pequeñas y medianas empresas.
+    </p>
+</section>
+
+
+<section class="section problem" id="section-Service" data-aos="fade-up">
+    <h2>Servicios</h2>
+    <p><p>Brindamos servicios tecnológicos personalizados para empresas en proceso de digitalización.</p></p>
+
+    <div class="grid" data-aos="fade-down">
+        <div class="card">
+            <img src="static/img/Stok1.png" onclick="openModal(this.src)" alt="Stokio">
+            <h3>Stokio Inventary 📋</h3>
+            <p>Aplicativo web de inventario</p>
+        </div>
+        <div class="card">
+            <img src="static/img/Captura de pantalla 2026-05-03 214452.png" onclick="openModal(this.src)" alt="Barberzone">
+            <h3>BarberZone </h3>
+            <p>Aplicativo web de Citas </p>
+        </div>
+        <div class="card">
+            <img src="static/img/Tkinter.png" onclick="openModal(this.src)" alt="Tkinter">
+            <h3>Aplicativo de escritorio.</h3>
+            <p>Gestión de inventario</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="section" data-aos="fade-up">
+    <h2>¿Por qué elegirnos?</h2>
+    <div class="grid" data-aos="fade-down">
+        <div class="card">
+            <h3>🎯 Personalización</h3>
+            <p>Software hecho a tu medida.</p>
+        </div>
+        <div class="card">
+            <h3>💰 Costos accesibles</h3>
+            <p>Soluciones pensadas para pymes.</p>
+        </div>
+        <div class="card">
+            <h3>🤝 Soporte continuo</h3>
+            <p>Acompañamiento constante.</p>
+        </div>
+    </div>
+    <br><br>
+    <section class="section" data-aos="fade-down">
+          <p>Impulsamos la digitalización, reducimos el uso de papel y mejoramos la eficiencia empresarial.</p>
+    </section>
+</section>
+
+
+<section class="section" data-aos="fade-up">
+    <h2>Contáctanos</h2>
+    <p>Déjanos tu mensaje y te responderemos lo antes posible.</p>
+
+    <form class="contact-form" id="contactForm">
+        <div class="input-group">
+            <input type="text" id="name" required>
+            <label>Nombre</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="email" required>
+            <label>Correo electrónico</label>
+        </div>
+
+        <div class="input-group">
+            <textarea id="message" rows="5" required></textarea>
+            <label>Mensaje</label>
+        </div>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+    </form>
+
+    <p id="formMsg"></p>
+</section>
+
+<section class="cta" data-aos="fade-up">
+    <h2>Impulsa tu negocio hoy</h2>
+    <p>Da el siguiente paso hacia la transformación digital</p>
+</section>
+
+<footer>
+    <p>© 2026 NovaSolutions</p>
+</footer>
+
+<div id="modal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>   
+    <img id="modal-img" onclick="event.stopPropagation()">
+</div>
+
+<script src="static/script.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // duración animación
+    once: true      // solo se anima una vez
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script src="static/enviarEmail.js"></script>
+</body>
+</html>
